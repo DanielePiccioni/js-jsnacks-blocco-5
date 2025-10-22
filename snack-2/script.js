@@ -5,4 +5,7 @@ const people = [
 ];
 
 // Stampa in console tutti i nomi
+const nomepersone = people.map(persone => persone.name);
+console.log(nomepersone);
+
 // Risultato: 'Paolo', 'Giulia', 'Marco'
