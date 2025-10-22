@@ -20,4 +20,7 @@ const students = [
 ];
 
 // Recupera la classe dello studente 'Marco Lanci'
+const marco = students.filter(studente => studente.name === 'Marco Lanci')[0];
+console.log(marco.class);
+
 // Risultato: '3C'
