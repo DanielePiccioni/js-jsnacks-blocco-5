@@ -12,3 +12,11 @@ const zucchine = [
 ];
 
 // A partire dall'array fornito, crea due array. Uno con le zucchine più lunghe di almeno 15cm. L'altro con le restanti.
+//zucchine piu lunghe di almeno 15cm
+const zucchinelunghe = zucchine.filter(z => z.length >= 15);
+// zucchine rimaneenti
+const zucchinerestanti = zucchine.filter(z => z.length < 15);
+//stampare in console
+console.log(zucchinelunghe);
+console.log(zucchinerestanti);
+
